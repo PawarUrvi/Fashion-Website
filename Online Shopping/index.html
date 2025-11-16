@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Fashion Shopping - Home</title>
+</head>
+<body>
+    <header>
+        <h1>Fashion Shopping</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Welcome to Our Online Store!</h2>
+        <p>Your one-stop shop for everything you need, from fashion to electronics, all at great prices.</p>
+        <div class="alert">Check out our latest products!</div>
+        <button onclick="window.location.href='products.html'">Shop Now</button>
+
+        <!-- Featured Products Section -->
+        <section class="featured-products">
+            <h3>Featured Products</h3>
+            <div class="product-grid">
+                <div class="product">
+                    <img src="shirt1.jpg" alt="Featured Product 1" class="product-image">
+                    <h4>Featured Product 1</h4>
+                    <p>Price: ₹1499</p>
+                    <button onclick="addToCart('Featured Product 1', 1499)">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="shirt2.jpg" alt="Featured Product 2" class="product-image">
+                    <h4>Featured Product 2</h4>
+                    <p>Price: ₹1299</p>
+                    <button onclick="addToCart('Featured Product 2', 1299)">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+       
+        <!-- Customer Testimonials Section -->
+        <section class="testimonials">
+            <h3>What Our Customers Say</h3>
+            <div class="testimonial">
+                <p>"This is the best online shopping experience I've ever had. The quality of products is excellent!"</p>
+                <p>- Rahul</p>
+            </div>
+            <div class="testimonial">
+                <p>"Fast delivery and great customer support. I highly recommend this store!"</p>
+                <p>- Priya</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Online Shopping. All rights reserved.</p>
+        <div class="social-media">
+            <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
